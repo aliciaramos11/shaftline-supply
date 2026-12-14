@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shaftline Supply</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f11);--soft:light-dark(#f4f4f2,#18181b);--ink:light-dark(#0b0b0c,#f4f4f2);--mute:light-dark(#4a4b50,#b9bac0);--line:light-dark(#e1e1de,#2c2c31);--blk:#0b0b0c;--steel:#8e959d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.6 Manrope,"Helvetica Neue",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,sans-serif;font-weight:700;line-height:1.08;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(32px,4.4vw,48px)}
+a{color:inherit}.wrap{max-width:1280px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:14px;font-weight:700;color:var(--steel);margin:0 0 12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;font:700 16px Manrope,sans-serif;text-decoration:none;border:2px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn.line{background:transparent;color:var(--ink)}
+.btn.w{background:#fff;color:#0b0b0c;border-color:#fff}.btn.wl{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+button,input,textarea{font:inherit}
+:focus-visible{outline:3px solid var(--steel);outline-offset:3px}
+html{scroll-padding-top:120px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.util{background:var(--blk);color:#e7e7e4;font-size:13px;font-weight:600}
+.util .wrap{display:flex;justify-content:space-between;gap:16px;padding-block:9px}
+.util span:last-child{color:#9fa3a8}
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:28px;height:78px}
+.logo{display:flex;flex-direction:column;text-decoration:none;line-height:1;flex:none}
+.logo .w{font:600 24px "Bodoni Moda",serif;letter-spacing:.24em}
+.logo .s{font-size:10px;font-weight:700;color:var(--mute);letter-spacing:.42em;margin-top:6px}
+.nav{display:flex;gap:6px;font-weight:600;font-size:15px}
+.nav a,.nav button{display:flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:999px;text-decoration:none;border:0;background:none;color:var(--ink);cursor:pointer;font-weight:600;font-size:15px}
+.nav a:hover,.nav button:hover,.nav button[aria-expanded=true]{background:var(--soft)}
+.tools{margin-left:auto;display:flex;align-items:center;gap:8px}
+.search{display:flex;align-items:center;gap:8px;height:46px;padding:0 16px;border-radius:999px;background:var(--soft);width:250px}
+.search input{border:0;background:none;outline:0;color:var(--ink);width:100%;font-size:15px}
+.ib{display:flex;align-items:center;gap:8px;min-height:46px;padding:0 14px;border-radius:999px;border:0;background:none;color:var(--ink);cursor:pointer;font-weight:600;font-size:15px}
+.ib:hover{background:var(--soft)}
+.ib i{font-style:normal;min-width:22px;height:22px;border-radius:11px;background:var(--ink);color:var(--bg);font-size:12px;font-weight:700;display:grid;place-items:center;padding:0 6px}
+.burger{display:none}
+.mega{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 30px 60px rgba(0,0,0,.12);display:none}
+.mega.on{display:block}
+.mg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;padding-block:24px}
+.mg a{text-decoration:none;font-weight:700;font-size:15px}
+.mg img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;background:#fff;border:1px solid var(--line);margin-bottom:10px}
+.mg small{display:block;color:var(--mute);font-weight:500;font-size:13px}
+@media(max-width:1080px){.search{width:180px}}
+@media(max-width:900px){.nav,.search,.ib .lb{display:none}.burger{display:flex}.hd{gap:8px}.logo .w{font-size:20px}.util span:last-child{display:none}}
+</style>
+<div class="util"><div class="wrap"><span>Trade supply for lift installers · Sydney</span><span>Secure checkout · Afterpay available</span></div></div>
+<header id="hdr">
+  <div class="wrap hd">
+    <button class="ib burger" type="button" id="burger" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2"/></svg></button>
+    <a class="logo" href="#top" aria-label="Shaftline Supply home"><span class="w">SHAFTLINE</span><span class="s">SUPPLY · SYDNEY</span></a>
+    <nav class="nav">
+      <button type="button" id="shopBtn" aria-expanded="false" aria-controls="mega">Shop <svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="2" fill="none"/></svg></button>
+      <a href="#kits">Installation kits</a><a href="#trade">Trade pricing</a><a href="#about">About</a>
+    </nav>
+    <div class="tools">
+      <label class="search"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="2" fill="none"/><path d="M12.5 12.5l4 4" stroke="currentColor" stroke-width="2"/></svg><input id="hs" type="search" placeholder="Search parts, e.g. M12" aria-label="Search parts"></label>
+      <button class="ib" type="button" id="signBtn" aria-label="Sign in"><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="7" r="4" stroke="currentColor" stroke-width="2" fill="none"/><path d="M3 18c1-4 4-5 7-5s6 1 7 5" stroke="currentColor" stroke-width="2" fill="none"/></svg><span class="lb">Sign in</span></button>
+      <button class="ib" type="button" id="openBag" aria-label="Open bag"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M4 6h12l-1 12H5z" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/><path d="M7 6a3 3 0 016 0" stroke="currentColor" stroke-width="2" fill="none"/></svg><span class="lb">Bag</span><i id="bc">0</i></button>
+    </div>
+  </div>
+  <div class="mega" id="mega"><div class="wrap mg" id="mg"></div></div>
+</header>
+
+<style>
+#top{position:relative;background:radial-gradient(90% 120% at 72% 45%,#34363b 0%,#17181b 48%,#09090a 100%);color:#fff;overflow:hidden}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(760px,calc(100vh - 116px));align-items:center}
+.ht{position:relative;z-index:2;padding:56px 0}
+.ht .eyebrow{color:#a9aeb4}
+.ht h1{font-size:clamp(42px,5.4vw,76px);letter-spacing:-.035em}
+.ht p{font-size:19px;color:#c9cbcf;max-width:30em;margin:22px 0 34px;font-weight:500}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.stage{position:relative;height:100%;min-height:520px}
+#gl{position:absolute;inset:0 -24px 0 -60px;width:calc(100% + 84px);height:100%;display:block;cursor:grab;touch-action:pan-y}
+#gl:active{cursor:grabbing}
+.tag{position:absolute;right:0;bottom:34px;text-align:right;font-size:14px;color:#a9aeb4}
+.tag b{display:block;color:#fff;font-size:18px}
+.drag{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);font-size:13px;color:#a9aeb4;display:flex;gap:8px;align-items:center;white-space:nowrap}
+@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:0}.ht{padding:40px 0 0}.ht p{font-size:17px}.stage{min-height:420px}#gl{inset:0 -24px;width:calc(100% + 48px)}.tag{right:0;bottom:20px}.drag{left:0;transform:none;bottom:20px}}
+</style>
+<section id="top">
+  <div class="wrap hero">
+    <div class="ht">
+      <p class="eyebrow">Lift installation hardware · Australia</p>
+      <h1>The hardware behind Australia's lifts.</h1>
+      <p>Complete installation kits and precision fixings for lift installers and elevator companies. Counted per lift, packed by people from the trade, delivered to your site.</p>
+      <div class="ctas"><a class="btn w" href="#kits">Shop installation kits</a><a class="btn wl" href="#shop">Browse catalogue</a></div>
+    </div>
+    <div class="stage">
+      <canvas id="gl" aria-label="Realistic 3D steel hex bolt with nut and washer. Drag to turn it."></canvas>
+      <div class="drag"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M3 9h12M6 6L3 9l3 3M12 6l3 3-3 3" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>Drag to turn</div>
+      <div class="tag"><b>M12 × 50 hex bolt</b>Zinc-plated · with washer &amp; nut</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.trust{border-bottom:1px solid var(--line)}
+.trust ul{list-style:none;margin:0 auto;max-width:1280px;padding:22px 24px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.trust li{display:flex;gap:12px;align-items:center;font-weight:700;font-size:15px;line-height:1.3}
+.trust small{display:block;font-weight:500;color:var(--mute);font-size:13px}
+.trust svg{flex:none}
+@media(max-width:900px){.trust ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="trust" aria-label="Why Shaftline"><ul id="trust"></ul></section>
+
+<style>
+#cats{padding:90px 0 40px}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:30px}
+.sh p{margin:0;color:var(--mute);max-width:32em}
+.ct{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.ct a{position:relative;display:block;text-decoration:none;border-radius:20px;overflow:hidden;background:#f1f1ef;color:#0b0b0c;aspect-ratio:1}.ct small{color:#4a4b50}
+.ct a:first-child{grid-row:span 2;aspect-ratio:auto}
+.ct img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:8% 16% 28%;mix-blend-mode:multiply;transition:transform .5s}
+.ct a:first-child img{object-fit:cover;padding:0;mix-blend-mode:normal}
+.ct a:hover img{transform:scale(1.05)}
+.ct span{position:absolute;left:22px;bottom:18px;right:22px;display:flex;justify-content:space-between;align-items:end;font-weight:700;font-size:21px}
+.ct small{display:block;font-weight:500;font-size:14px}
+.ct a:first-child span{color:#fff}.ct a:first-child small{color:#d6d7da}
+.ct a:first-child::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.ct a:first-child span{z-index:1}
+.ct em{font-style:normal;width:40px;height:40px;border-radius:20px;background:var(--bg);color:var(--ink);display:grid;place-items:center;flex:none}
+@media(max-width:900px){.ct{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ct a:first-child{grid-column:1/-1;grid-row:auto;aspect-ratio:16/10}.ct span{font-size:17px;left:14px;right:14px;bottom:12px}.ct img{padding:6% 20% 40%}.ct em{display:none}}
+</style>
+<section id="cats">
+  <div class="wrap">
+    <div class="sh"><div><p class="eyebrow">Shop by category</p><h2>Everything for the shaft</h2></div><p>From complete kits to single packs of fixings, sized M4 to M12.</p></div>
+    <div class="ct" id="ct"></div>
+  </div>
+</section>
+
+<style>
+#kits{padding:60px 0 90px}
+.kit{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:0;border-radius:24px;overflow:hidden;background:var(--blk);color:#fff}
+.kit .ph{position:relative;min-height:520px}
+.kit .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.kit .ph span{position:absolute;left:20px;top:20px;background:#fff;color:#0b0b0c;font-size:13px;font-weight:700;padding:8px 14px;border-radius:999px}
+.kit .bd{padding:44px 40px;display:flex;flex-direction:column;gap:16px}
+.kit .eyebrow{color:#a9aeb4}
+.kit h2{font-size:clamp(30px,3.4vw,42px)}
+.kit p{color:#c9cbcf;margin:0}
+.price{font-size:52px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.price small{font-size:16px;font-weight:600;color:#a9aeb4;letter-spacing:0}
+.ap{font-size:14px;color:#a9aeb4}
+.opt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.opt button{min-height:64px;border-radius:14px;border:1.5px solid #3a3b40;background:none;color:#fff;cursor:pointer;font-weight:700;font-size:15px;line-height:1.2}
+.opt button small{display:block;font-weight:500;color:#a9aeb4;font-size:12px}
+.opt button[aria-pressed=true]{border-color:#fff;background:#fff;color:#0b0b0c}.opt button[aria-pressed=true] small{color:#4a4b50}
+.inside{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px;border-top:1px solid #2c2c31;padding-top:18px;font-size:15px}
+.inside b{font-size:22px;display:block}
+.inside span{color:#a9aeb4}
+.kit details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;font-size:15px}
+.full{columns:2;column-gap:24px;font-size:14px;color:#c9cbcf}
+.full div{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid #2c2c31;break-inside:avoid}
+@media(max-width:900px){.kit{grid-template-columns:1fr}.kit .ph{min-height:300px}.kit .bd{padding:30px 22px}.full{columns:1}}
+</style>
+<section id="kits">
+  <div class="wrap">
+    <div class="kit">
+      <div class="ph"><img src="img/kit.jpg" alt="Lift shaft during installation, guide rails and brackets" loading="lazy"><span>Best value</span></div>
+      <div class="bd">
+        <p class="eyebrow">Installation kit</p>
+        <h2>Complete lift installation hardware kit</h2>
+        <p>Every bolt, washer, anchor and screw a standard lift installation calls for. Over 3,000 pieces across 22 lines, in one box per lift.</p>
+        <div class="opt" role="group" aria-label="Number of lifts" id="opt"></div>
+        <div><div class="price" id="kp">$1,699 <small>for 1 lift</small></div><div class="ap" id="ka">or 4 payments of $424.75 with Afterpay</div></div>
+        <button class="btn w" type="button" id="kitAdd">Add kit to bag</button>
+        <div class="inside" id="inside"></div>
+        <details><summary>See all 22 lines in the kit</summary><div class="full" id="full"></div></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#shop{padding:40px 0 100px}
+.bar{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;margin-bottom:26px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.chips button{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;font-weight:600;font-size:15px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cnt{color:var(--mute);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:30px 20px}
+.card{display:flex;flex-direction:column}
+.card .im{position:relative;aspect-ratio:1;border-radius:18px;overflow:hidden;background:#fff;border:1px solid var(--line);margin-bottom:14px}
+.card .im img{width:100%;height:100%;object-fit:contain;padding:8%;transition:transform .4s}
+.card:hover .im img{transform:scale(1.05)}
+.card .c{font-size:13px;font-weight:700;color:var(--steel)}
+.card h3{font-size:18px;font-weight:700;margin:3px 0 2px;letter-spacing:-.01em}
+.card .sz{font-size:15px;color:var(--mute)}
+.card .rw{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px}
+.card .pr{font-size:20px;font-weight:800}.card .pr.na{font-size:14px;font-weight:600;color:var(--mute)}
+.card button{min-height:46px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;font-weight:700;font-size:14px}
+.card button.q{background:none;color:var(--ink)}
+.card button.ok{background:#2f7a4a;border-color:#2f7a4a;color:#fff}
+.none{color:var(--mute);padding:30px 0}
+@media(max-width:560px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.card .rw{flex-direction:column;align-items:stretch}.card h3{font-size:16px}}
+</style>
+<section id="shop">
+  <div class="wrap">
+    <div class="sh"><div><p class="eyebrow">Catalogue</p><h2>Fixings by the pack</h2></div><p>Top up a kit or order single lines. Items without a listed price are added to a quote.</p></div>
+    <div class="bar"><div class="chips" id="chips" role="group" aria-label="Category"></div><span class="cnt" id="cnt"></span></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<style>
+#about{background:var(--soft);padding:100px 0}
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.ab p{color:var(--mute)}
+.pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.pts div{background:var(--bg);border-radius:18px;padding:20px}
+.pts b{display:block;font-size:17px;margin-bottom:4px}.pts span{font-size:14px;color:var(--mute)}
+.mos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.mos img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:18px;padding:12%}
+@media(max-width:900px){.ab{grid-template-columns:1fr;gap:36px}.pts{grid-template-columns:1fr}}
+</style>
+<section id="about">
+  <div class="wrap ab">
+    <div>
+      <p class="eyebrow">About Shaftline</p>
+      <h2>Built by lift installers, for lift installers.</h2>
+      <p>Shaftline is based in Sydney and run by people from the lift installation trade. Every product in the range was chosen from real on-site experience, so your team gets the right fasteners in the right sizes, without the guesswork.</p>
+      <div class="pts"><div><b>Complete</b><span>Every line a standard installation needs.</span></div><div><b>Correct</b><span>Sizes from real brackets, rails and landings.</span></div><div><b>Delivered</b><span>Sent to your site, ready for your crew.</span></div></div>
+    </div>
+    <div class="mos"><img src="img/m12x50.jpg" alt="M12 zinc-plated hex bolt" loading="lazy"><img src="img/m10nut.jpg" alt="M10 hex nut" loading="lazy"><img src="img/m12spring.jpg" alt="M12 spring washer" loading="lazy"><img src="img/m12x80through.jpg" alt="M12 galvanised through bolt" loading="lazy"></div>
+  </div>
+</section>
+
+<style>
+#trade{padding:100px 0}
+.tr{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px}
+.tr p{color:var(--mute)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:grid;gap:6px;font-size:14px;font-weight:700}
+label.full{grid-column:1/-1}
+input:not(#hs),textarea{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);padding:14px 16px;font-size:16px;border-radius:12px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.note{grid-column:1/-1;background:var(--soft);border-radius:12px;padding:12px 16px;display:none;font-size:15px}
+@media(max-width:900px){.tr{grid-template-columns:1fr;gap:30px}form{grid-template-columns:1fr}}
+</style>
+<section id="trade">
+  <div class="wrap tr">
+    <div><p class="eyebrow">Trade pricing</p><h2>Supplying a project?</h2><p>For lift companies and contractors ordering five kits or more, or large quantities of single lines. Tell us about the job and we'll reply with pricing and availability.</p></div>
+    <form id="qf">
+      <label>Full name<input name="n" required autocomplete="name"></label>
+      <label>Company<input name="c" required autocomplete="organization"></label>
+      <label>Email<input name="e" type="email" required autocomplete="email"></label>
+      <label>Phone<input name="ph" type="tel" autocomplete="tel"></label>
+      <label>Delivery suburb or postcode<input name="s" required></label>
+      <label>Number of lifts<input name="l" type="number" min="1" inputmode="numeric"></label>
+      <label class="full">What you need<textarea name="p" id="qp" required placeholder="e.g. 6 installation kits and 500 × M12 × 50 bolts"></textarea></label>
+      <div><button class="btn" type="submit">Send request</button></div>
+      <div class="note" id="sent" role="status">Preview: this form will send to your inbox once the site is live.</div>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{background:var(--blk);color:#a9aeb4;padding:70px 0 34px;font-size:15px}
+.ft{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:30px}
+footer .logo{color:#fff}footer .logo .s{color:#a9aeb4}
+footer h4{color:#fff;margin:0 0 12px;font-size:15px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}footer a{text-decoration:none}footer a:hover{color:#fff}
+.fb{border-top:1px solid #2c2c31;margin-top:44px;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px}
+@media(max-width:900px){.ft{grid-template-columns:1fr 1fr}.ft>div:first-child{grid-column:1/-1}}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div><a class="logo" href="#top"><span class="w">SHAFTLINE</span><span class="s">SUPPLY · SYDNEY</span></a><p style="max-width:26em;margin-top:18px">Lift installation hardware for installers and elevator companies across Australia.</p></div>
+      <div><h4>Shop</h4><ul id="fcats"></ul></div>
+      <div><h4>Company</h4><ul><li><a href="#about">About</a></li><li><a href="#trade">Trade pricing</a></li><li><a href="#kits">Installation kits</a></li></ul></div>
+      <div><h4>We accept</h4><ul><li>Visa · Mastercard · Amex</li><li>Apple Pay · Google Pay</li><li>Afterpay</li></ul></div>
+    </div>
+    <div class="fb"><span>© 2026 Shaftline Supply · Sydney, Australia</span><span>Prices in AUD</span></div>
+  </div>
+</footer>
+
+<style>
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:40;opacity:0;pointer-events:none;transition:opacity .3s}
+.pane{position:fixed;top:0;bottom:0;width:min(460px,100%);background:var(--bg);z-index:41;transition:transform .35s;display:flex;flex-direction:column}
+.pane.r{right:0;transform:translateX(100%)}.pane.l{left:0;transform:translateX(-100%)}
+.ov .scrim{opacity:1;pointer-events:auto}.pane.on{transform:none}
+.ph2{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;border-bottom:1px solid var(--line)}
+.ph2 h3{font-size:22px}.x{width:44px;height:44px;border-radius:22px;border:0;background:var(--soft);color:var(--ink);font-size:24px;cursor:pointer}
+.pb{flex:1;overflow:auto;padding:0 22px}
+.li{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:6px 14px;padding:18px 0;border-bottom:1px solid var(--line);align-items:start}
+.li img{width:72px;height:72px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:12px;grid-row:span 2}
+.li h4{margin:0;font-size:16px}.li .m{font-size:14px;color:var(--mute)}
+.li .t{text-align:right;font-weight:700}
+.li .r{grid-column:2/-1;display:flex;gap:12px;align-items:center}
+.qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:999px}
+.qty button{width:40px;height:40px;border:0;background:none;color:var(--ink);cursor:pointer;font-size:18px}
+.qty output{width:26px;text-align:center;font-weight:700}
+.rm{border:0;background:none;color:var(--mute);text-decoration:underline;cursor:pointer;min-height:44px;font-size:14px}
+.grp{font-size:13px;font-weight:700;color:var(--steel);padding-top:18px}
+.pf{padding:20px 22px;border-top:1px solid var(--line);display:grid;gap:10px}
+.tot{display:flex;justify-content:space-between;font-size:22px;font-weight:800}
+.pf small{color:var(--mute)}.pf .btn{width:100%}
+.msg{background:var(--soft);border-radius:12px;padding:12px 14px;font-size:14px;display:none}
+.mm a{display:flex;align-items:center;gap:14px;text-decoration:none;font-weight:700;padding:10px 0;border-bottom:1px solid var(--line)}
+.mm img{width:56px;height:56px;border-radius:12px;object-fit:contain;background:#fff;border:1px solid var(--line)}
+.mm .lk a{padding:16px 0;font-size:18px}
+.msr{display:flex;align-items:center;gap:8px;height:50px;padding:0 16px;border-radius:999px;background:var(--soft);margin:18px 0}
+.msr input{border:0;background:none;outline:0;color:var(--ink);width:100%;font-size:16px}
+.modal{position:fixed;inset:0;z-index:42;display:none;place-items:center;padding:20px}
+.modal.on{display:grid}
+.mc{background:var(--bg);border-radius:22px;padding:30px;width:min(420px,100%);display:grid;gap:14px;position:relative}
+.mc .x{position:absolute;right:14px;top:14px}
+.mc h3{font-size:26px}.mc p{margin:0;color:var(--mute);font-size:15px}
+</style>
+<div id="ov"><div class="scrim" id="scrim"></div>
+  <aside class="pane r" id="bagP" role="dialog" aria-label="Your bag" aria-modal="true">
+    <div class="ph2"><h3>Your bag</h3><button class="x" type="button" data-close aria-label="Close">×</button></div>
+    <div class="pb" id="dl"></div>
+    <div class="pf">
+      <div class="tot"><span>Subtotal</span><span id="sub">$0.00</span></div>
+      <small>Prices in AUD. Delivery confirmed at checkout.</small>
+      <button class="btn" type="button" id="checkout">Checkout</button>
+      <button class="btn line" type="button" id="toQuote">Send as quote request</button>
+      <div class="msg" id="msg" role="status"></div>
+    </div>
+  </aside>
+  <aside class="pane l" id="menuP" role="dialog" aria-label="Menu" aria-modal="true">
+    <div class="ph2"><a class="logo" href="#top" data-close><span class="w" style="font-size:20px">SHAFTLINE</span></a><button class="x" type="button" data-close aria-label="Close">×</button></div>
+    <div class="pb mm">
+      <label class="msr"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="2" fill="none"/><path d="M12.5 12.5l4 4" stroke="currentColor" stroke-width="2"/></svg><input id="ms" type="search" placeholder="Search parts, e.g. M12" aria-label="Search parts"></label>
+      <div id="mcats"></div>
+      <div class="lk"><a href="#trade" data-close>Trade pricing</a><a href="#about" data-close>About</a><a href="#" id="mSign">Sign in</a></div>
+    </div>
+  </aside>
+  <div class="modal" id="signM" role="dialog" aria-label="Sign in" aria-modal="true">
+    <form class="mc" id="sf">
+      <button class="x" type="button" data-close aria-label="Close">×</button>
+      <h3>Sign in</h3>
+      <p>Trade customers: see your orders and reorder kits in one tap.</p>
+      <label>Email<input type="email" required autocomplete="email"></label>
+      <label>Password<input type="password" required autocomplete="current-password"></label>
+      <button class="btn" type="submit">Sign in</button>
+      <div class="msg" id="smsg" role="status">Preview: sign-in connects once the site is live.</div>
+    </form>
+  </div>
+</div>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=v=>'$'+v.toLocaleString('en-AU',{minimumFractionDigits:2,maximumFractionDigits:2});
+const m0=v=>'$'+v.toLocaleString('en-AU');
+const KIT=1699;
+const $=id=>document.getElementById(id);
+
+const CATS=[['Bolts','m12x50','Hex and set bolts'],['Washers & nuts','m10nut','Flat, spring, nuts'],['Bolt sets','m8x30set','Bolt, washer & nut'],['Screws','tek','Machine, Tek, wood'],['Anchors','m12x80through','Galvanised through bolts'],['Finishing','roller','Brushes and rollers']];
+// id, name, category, spec, price, img
+const P=[
+['b1','Zinc-plated hex bolts','Bolts','M12 × 50 · 50 pack',0,'m12x50'],
+['b2','Hex bolts','Bolts','M12 × 40 · 50 pack',0,'m12x40'],
+['b3','Zinc-plated hex bolts','Bolts','M10 × 45 · 50 pack',0,'m10x45'],
+['b4','Zinc-plated hex set bolts','Bolts','M6 × 35 · 50 pack',0,'m6x35'],
+['w1','Flat washers','Washers & nuts','M12 · 12 × 37 × 3 mm · 100 pack',34.95,'m12flat'],
+['w2','Spring washers','Washers & nuts','M12 · 12 × 21.1 × 2.5 mm · 100 pack',24.95,'m12spring'],
+['w3','Flat washers','Washers & nuts','M10 · 21 × 1.6 mm · 100 pack',19.95,'m10flat'],
+['w4','16G flat washers','Washers & nuts','¼ × 1 inch · 100 pack',24.95,'quarterwasher'],
+['w5','Flat & spring washer sets','Washers & nuts','M6 · 100 pack',19.95,'m6washerset'],
+['w6','Zinc-plated hex nuts','Washers & nuts','M10 · 100 pack',29.95,'m10nut'],
+['s1','Hex bolt & washer sets','Bolt sets','M8 × 30 · 25 pack',0,'m8x30set'],
+['s2','Hex bolt & washer sets','Bolt sets','M8 × 45 · 25 pack',0,'m8x45set'],
+['s3','Bolt, washer & flange nut sets','Bolt sets','M4 × 60 · 50 pack',0,'m4x60set'],
+['f1','Countersunk Phillips screws','Screws','M6 × 15 · 100 pack',0,'m6x15'],
+['f2','Pan head Phillips machine screws','Screws','M6 × 20 · 100 pack',0,'m6x20'],
+['f3','Self-drilling Tek screws','Screws','100 pack',0,'tek'],
+['f4','Hex head self-drilling screws','Screws','100 pack',0,'hexselfdrill'],
+['f5','Wood screws','Screws','100 pack',0,'wood'],
+['a1','Galvanised through bolts','Anchors','M12 × 80 · 25 pack',0,'m12x80through'],
+['a2','Galvanised through bolts','Anchors','M8 × 80 · 100 box',0,'m8x80through'],
+['p1','Paint brush','Finishing','2 inch · 1 unit',0,'brush'],
+['p2','Sponge roller with paint tray','Finishing','1 set',0,'roller'],
+];
+const img=n=>`img/${n}.jpg`;
+const byId=Object.fromEntries(P.map(p=>[p[0],p]));
+byId.kit=['kit','Lift installation hardware kit','Kits','Complete kit, one per lift',KIT,'kit'];
+const count=c=>P.filter(p=>p[2]===c).length;
+
+// menus
+$('mg').innerHTML=`<a href="#kits" data-cat=""><img src="${img('kit')}" alt="" loading="lazy">Installation kits<small>One box per lift</small></a>`+CATS.slice(0,5).map(c=>`<a href="#shop" data-cat="${esc(c[0])}"><img src="${img(c[1])}" alt="" loading="lazy">${esc(c[0])}<small>${count(c[0])} products</small></a>`).join('');
+$('mcats').innerHTML=`<a href="#kits" data-close><img src="${img('kit')}" alt="">Installation kits</a>`+CATS.map(c=>`<a href="#shop" data-cat="${esc(c[0])}" data-close><img src="${img(c[1])}" alt="">${esc(c[0])}</a>`).join('');
+$('ct').innerHTML=`<a href="#kits"><img src="${img('kit')}" alt="Lift shaft during installation"><span><div>Installation kits<small>Complete hardware, one box per lift</small></div><em>→</em></span></a>`+CATS.map(c=>`<a href="#shop" data-cat="${esc(c[0])}"><img src="${img(c[1])}" alt="" loading="lazy"><span><div>${esc(c[0])}<small>${esc(c[2])}</small></div><em>→</em></span></a>`).join('');
+$('fcats').innerHTML=['Installation kits',...CATS.map(c=>c[0])].map(c=>`<li><a href="${c==='Installation kits'?'#kits':'#shop'}" data-cat="${c==='Installation kits'?'':esc(c)}">${esc(c)}</a></li>`).join('');
+$('trust').innerHTML=[['Based in Sydney','Supplying Australia-wide','M12 22a10 10 0 100-20 10 10 0 000 20zM12 6v6l4 2'],['Built by installers','Sizes from real jobs','M4 20l8-16 8 16zM12 10v5'],['Secure checkout','Card, Apple Pay, Google Pay','M5 11h14v10H5zM8 11V8a4 4 0 018 0v3'],['Afterpay available','Pay in 4 instalments','M4 12h16M12 4v16']].map(t=>`<li><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="${t[2]}"/></svg><div>${t[0]}<small>${t[1]}</small></div></li>`).join('');
+
+const mega=$('mega'),shopBtn=$('shopBtn');
+const setMega=o=>{mega.classList.toggle('on',o);shopBtn.setAttribute('aria-expanded',o)};
+shopBtn.addEventListener('click',()=>setMega(!mega.classList.contains('on')));
+$('hdr').addEventListener('mouseleave',()=>setMega(false));
+
+// overlays
+const ov=$('ov');
+const show=id=>{['bagP','menuP'].forEach(p=>$(p).classList.toggle('on',p===id));$('signM').classList.toggle('on',id==='signM');ov.classList.add('ov');$('msg').style.display='none'};
+const hide=()=>{['bagP','menuP'].forEach(p=>$(p).classList.remove('on'));$('signM').classList.remove('on');ov.classList.remove('ov')};
+$('openBag').addEventListener('click',()=>show('bagP'));
+$('burger').addEventListener('click',()=>show('menuP'));
+$('signBtn').addEventListener('click',()=>show('signM'));
+$('mSign').addEventListener('click',e=>{e.preventDefault();show('signM')});
+$('scrim').addEventListener('click',hide);
+$('signM').addEventListener('click',e=>{if(e.target.id==='signM')hide()});
+addEventListener('keydown',e=>{if(e.key==='Escape'){hide();setMega(false)}});
+$('sf').addEventListener('submit',e=>{e.preventDefault();$('smsg').style.display='block'});
+
+// bag
+let bag={};try{bag=JSON.parse(localStorage.getItem('sl-bag2')||'{}')||{}}catch(e){bag={}}
+const save=()=>{try{localStorage.setItem('sl-bag2',JSON.stringify(bag))}catch(e){}};
+function drawBag(){
+  const ids=Object.keys(bag).filter(k=>byId[k]&&bag[k]>0);
+  $('bc').textContent=ids.reduce((a,k)=>a+bag[k],0);
+  const pr=ids.filter(k=>byId[k][4]),qt=ids.filter(k=>!byId[k][4]);
+  const line=k=>{const p=byId[k],n=bag[k];return `<div class="li"><img src="${img(p[5])}" alt=""><div><h4>${esc(p[1])}</h4><div class="m">${esc(p[3])}</div></div><div class="t">${p[4]?money(p[4]*n):'<span class="m">Quote</span>'}</div><div class="r"><div class="qty"><button type="button" data-d="-1" data-k="${k}" aria-label="Decrease">−</button><output>${n}</output><button type="button" data-d="1" data-k="${k}" aria-label="Increase">+</button></div><button class="rm" type="button" data-rm="${k}">Remove</button></div></div>`};
+  $('dl').innerHTML=!ids.length?'<p class="none">Your bag is empty.</p>':pr.map(line).join('')+(qt.length?'<div class="grp">For a quote · priced by our team</div>'+qt.map(line).join(''):'');
+  $('sub').textContent=money(pr.reduce((a,k)=>a+byId[k][4]*bag[k],0));
+  save();
+}
+const add=(k,n)=>{bag[k]=(bag[k]||0)+n;drawBag()};
+$('dl').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.rm||b.dataset.k;if(!k)return;if(b.dataset.rm)delete bag[k];else{bag[k]=(bag[k]||0)+ +b.dataset.d;if(bag[k]<1)delete bag[k]}drawBag()});
+$('checkout').addEventListener('click',()=>{const m=$('msg');m.style.display='block';m.textContent=Object.keys(bag).some(k=>byId[k]&&byId[k][4])?'Preview: secure card payment opens right here once the site is live.':'Add a priced item, or send your list as a quote request.'});
+$('toQuote').addEventListener('click',()=>{$('qp').value=Object.keys(bag).filter(k=>byId[k]).map(k=>`${bag[k]} × ${byId[k][1]} (${byId[k][3]})`).join('\n');hide();location.hash='trade'});
+
+// kit
+const OPT=[[1,'1 lift','Single kit'],[2,'2 lifts','2 kits'],[3,'3 lifts','3 kits']];let kq=1;
+function drawKit(){
+  $('opt').innerHTML=OPT.map(o=>`<button type="button" data-q="${o[0]}" aria-pressed="${o[0]===kq}">${o[1]}<small>${o[2]}</small></button>`).join('');
+  $('kp').innerHTML=`${m0(KIT*kq)} <small>for ${kq} lift${kq>1?'s':''}</small>`;
+  $('ka').textContent=`or 4 payments of ${money(KIT*kq/4)} with Afterpay · 5+ lifts: trade pricing`;
+}
+$('opt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;kq=+b.dataset.q;drawKit()});
+$('kitAdd').addEventListener('click',()=>{add('kit',kq);show('bagP')});
+drawKit();
+$('inside').innerHTML=[['900','bolts, M6 to M12'],['800','washers & washer sets'],['1,100','screws & self-drillers'],['100+','galvanised through bolts']].map(g=>`<div><b>${g[0]}</b><span>${g[1]}</span></div>`).join('');
+const inv=[['M12 × 40 bolts','200'],['M12 × 50 bolts','200'],['M12 flat washers 12 × 37 × 3 mm','200'],['M12 spring washers 12 × 21.1 × 2.5 mm','200'],['M10 × 45 bolts','100'],['M10 flat washers 21 × 1.6 mm','100'],['M10 nuts','100'],['M8 × 30 bolts with flat & spring washers','100 sets'],['M8 × 45 bolts with flat & spring washers','100 sets'],['M6 × 20 pan-head Phillips screws','300'],['M6 × 35 hex-set bolts','200'],['M6 flat & spring washers','200 sets'],['M6 × 15 countersunk screws','200'],['M8 × 80 through bolts','1 box'],['M12 × 80 through bolts','100'],['¼ × 1 16G washers','100'],['M4 × 60 bolts, washers & flange nuts','200 sets'],['Self-drilling Tek screws','300'],['Hex-head self-drilling screws','100'],['Wood screws','200'],['2-inch paintbrushes','10'],['Sponge rollers with trays','10']];
+$('full').innerHTML=inv.map(i=>`<div><span>${esc(i[0])}</span><b>${esc(i[1])}</b></div>`).join('');
+
+// catalogue
+let cur='All',term='';
+function drawShop(){
+  $('chips').innerHTML=['All',...CATS.map(c=>c[0])].map(c=>`<button type="button" aria-pressed="${c===cur}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+  const t=term.trim().toLowerCase();
+  const list=P.filter(p=>(cur==='All'||p[2]===cur)&&(!t||(p[1]+' '+p[2]+' '+p[3]).toLowerCase().includes(t)));
+  $('cnt').textContent=list.length+' product'+(list.length===1?'':'s')+(t?` for “${term.trim()}”`:'');
+  $('grid').innerHTML=list.length?list.map(p=>`<article class="card"><div class="im"><img src="${img(p[5])}" alt="${esc(p[1]+' '+p[3])}" loading="lazy"></div><div class="c">${esc(p[2])}</div><h3>${esc(p[1])}</h3><div class="sz">${esc(p[3])}</div><div class="rw">${p[4]?`<span class="pr">${money(p[4])}</span>`:'<span class="pr na">Price on request</span>'}<button type="button" class="${p[4]?'':'q'}" data-add="${p[0]}">${p[4]?'Add to bag':'Add to quote'}</button></div></article>`).join(''):'<p class="none">No parts match that search.</p>';
+}
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;drawShop()});
+$('grid').addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;const id=b.dataset.add;add(id,1);const t=b.textContent,c=b.className;b.className='ok';b.textContent='Added ✓';setTimeout(()=>{b.className=c;b.textContent=t},1300)});
+const doSearch=v=>{term=v;cur='All';drawShop()};
+$('hs').addEventListener('input',e=>doSearch(e.target.value));
+$('hs').addEventListener('keydown',e=>{if(e.key==='Enter')location.hash='shop'});
+$('ms').addEventListener('input',e=>doSearch(e.target.value));
+$('ms').addEventListener('keydown',e=>{if(e.key==='Enter'){hide();location.hash='shop'}});
+drawShop();
+
+// any link with data-cat sets the filter; data-close closes panes
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-cat]');if(a&&a.dataset.cat!==undefined&&a.dataset.cat!==''){cur=a.dataset.cat;term='';$('hs').value='';drawShop()}
+  if(e.target.closest('[data-close]'))hide();
+  if(e.target.closest('.mg a'))setMega(false);
+});
+$('qf').addEventListener('submit',e=>{e.preventDefault();$('sent').style.display='block'});
+drawBag();
+}
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const cv=document.getElementById('gl');
+if(!window.THREE){cv.insertAdjacentHTML('afterend','<img src="img/m12x50.jpg" alt="M12 hex bolt" style="position:absolute;inset:15%;width:70%;height:70%;object-fit:contain;border-radius:20px">')}
+else{
+const T=THREE,PI=Math.PI;
+const small=innerWidth<700;
+const R=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true,powerPreference:'high-performance'});
+R.setPixelRatio(Math.min(devicePixelRatio,small?1.75:1.5));
+R.outputEncoding=T.sRGBEncoding;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.0;
+R.physicallyCorrectLights=true;
+const sc=new T.Scene();
+const cam=new T.PerspectiveCamera(26,1,.1,100);
+
+// photographic studio environment: dark room, long strip softboxes, warm/cool rims
+const es=new T.Scene();
+const g=document.createElement('canvas');g.width=16;g.height=256;const x=g.getContext('2d');
+const gr=x.createLinearGradient(0,0,0,256);gr.addColorStop(0,'#3a3b3f');gr.addColorStop(.5,'#141416');gr.addColorStop(1,'#050506');x.fillStyle=gr;x.fillRect(0,0,16,256);
+const gt=new T.CanvasTexture(g);gt.encoding=T.sRGBEncoding;
+es.add(new T.Mesh(new T.SphereGeometry(30,32,16),new T.MeshBasicMaterial({map:gt,side:T.BackSide})));
+const soft=(c,i,x,y,z,w,h)=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(c).multiplyScalar(i),side:T.DoubleSide}));m.position.set(x,y,z);m.lookAt(0,0,0);es.add(m)};
+soft(0xffffff,3.2,-10,3,7,2.2,18);soft(0xffffff,2.4,10,1,5,1.6,16);soft(0xfff3e2,2.2,0,14,3,16,2.5);soft(0xdbe6ff,1.4,2,-4,-14,10,8);soft(0xffffff,1.2,-4,-12,6,14,1.2);
+const env=new T.PMREMGenerator(R).fromScene(es,.015).texture;sc.environment=env;
+
+// key light for crisp speculars + shadow
+const key=new T.DirectionalLight(0xffffff,2.2);key.position.set(-4,7,5);sc.add(key);
+
+// zinc-plated steel: slightly blue-silver, anisotropic look faked with fine roughness map
+const nc=document.createElement('canvas');nc.width=nc.height=256;const n=nc.getContext('2d');
+n.fillStyle='#7a7a7a';n.fillRect(0,0,256,256);
+for(let i=0;i<1600;i++){const v=100+Math.random()*80|0;n.fillStyle=`rgb(${v},${v},${v})`;n.fillRect(Math.random()*256,Math.random()*256,Math.random()*40+8,1)}
+const rough=new T.CanvasTexture(nc);rough.wrapS=rough.wrapT=T.RepeatWrapping;rough.repeat.set(2,4);
+const zinc=new T.MeshPhysicalMaterial({color:0xdfe6ee,metalness:1,roughness:.32,roughnessMap:rough,clearcoat:.4,clearcoatRoughness:.15,envMapIntensity:1.2});
+const bright=new T.MeshPhysicalMaterial({color:0xe9eef3,metalness:1,roughness:.18,clearcoat:.6,clearcoatRoughness:.08,envMapIntensity:1.3});
+
+const hexS=(r,hole)=>{const s=new T.Shape();for(let i=0;i<6;i++){const a=i/6*PI*2+PI/6,px=Math.cos(a)*r,py=Math.sin(a)*r;i?s.lineTo(px,py):s.moveTo(px,py)}s.closePath();if(hole){const h=new T.Path();h.absarc(0,0,hole,0,PI*2,true);s.holes.push(h)}return s};
+const ext=(shape,d,b,seg)=>{const geo=new T.ExtrudeGeometry(shape,{depth:d,bevelEnabled:true,bevelSize:b,bevelThickness:b,bevelSegments:seg,curveSegments:small?32:56});geo.rotateX(-PI/2);geo.translate(0,-d/2,0);geo.computeVertexNormals();return geo};
+
+// threaded shaft: lathe profile with real V-threads (approximation of helical thread, reads as real at a glance)
+const L=4.4,r0=.42,pitch=.14,depth=.06,start=-2.2,thrLen=3.2;
+const prof=[new T.Vector2(0,start-.02),new T.Vector2(r0-.08,start-.02),new T.Vector2(r0-depth,start+.06)];
+for(let y=start+.06;y<start+thrLen;y+=pitch){prof.push(new T.Vector2(r0,y+pitch*.42));prof.push(new T.Vector2(r0-depth,y+pitch))}
+prof.push(new T.Vector2(r0-.02,start+thrLen+.06),new T.Vector2(r0-.02,2.2),new T.Vector2(0,2.2));
+const shaftG=new T.LatheGeometry(prof,small?48:80);
+const bolt=new T.Group();
+const shaft=new T.Mesh(shaftG,zinc);bolt.add(shaft);
+const head=new T.Mesh(ext(hexS(.98),.6,.07,small?3:5),bright);head.position.y=2.52;bolt.add(head);
+// chamfer ring on head top (washer face look)
+const face=new T.Mesh(new T.CylinderGeometry(.86,.92,.04,small?48:80),bright);face.position.y=2.2;bolt.add(face);
+const ws=new T.Shape();ws.absarc(0,0,1.22,0,PI*2,false);const wh=new T.Path();wh.absarc(0,0,.47,0,PI*2,true);ws.holes.push(wh);
+const washer=new T.Mesh(ext(ws,.13,.025,3),zinc);washer.position.y=.55;bolt.add(washer);
+const nut=new T.Mesh(ext(hexS(.95,.45),.66,.06,small?3:5),bright);nut.position.y=.08;bolt.add(nut);
+const grp=new T.Group();grp.add(bolt);grp.rotation.set(.1,0,-.5);sc.add(grp);
+
+// soft contact shadow
+const sh=document.createElement('canvas');sh.width=sh.height=128;const s=sh.getContext('2d');
+const rg=s.createRadialGradient(64,64,0,64,64,64);rg.addColorStop(0,'rgba(0,0,0,.6)');rg.addColorStop(1,'rgba(0,0,0,0)');s.fillStyle=rg;s.fillRect(0,0,128,128);
+const shadow=new T.Mesh(new T.PlaneGeometry(6,2.4),new T.MeshBasicMaterial({map:new T.CanvasTexture(sh),transparent:true,depthWrite:false}));
+shadow.rotation.x=-PI/2;shadow.position.y=-3.1;sc.add(shadow);
+
+let w=0,h=0;
+function size(){w=cv.clientWidth;h=cv.clientHeight;if(!w||!h)return;R.setSize(w,h,false);cam.aspect=w/h;cam.position.set(0,.6,w/h<1?20:16.5);cam.lookAt(0,-.1,0);cam.updateProjectionMatrix()}
+const ro=new ResizeObserver(size);ro.observe(cv);size();
+
+let yaw=.6,vel=.0035,drag=false,lx=0,tilt=0;
+cv.addEventListener('pointerdown',e=>{drag=true;lx=e.clientX;cv.setPointerCapture(e.pointerId)});
+cv.addEventListener('pointermove',e=>{if(drag){vel=(e.clientX-lx)*.007;yaw+=vel;lx=e.clientX}else if(e.pointerType==='mouse'){tilt=((e.clientY/innerHeight)-.5)*.25}});
+const up=()=>drag=false;cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let visible=true;new IntersectionObserver(es=>{visible=es[0].isIntersecting}).observe(cv);
+let raf=0;
+function frame(t){
+  raf=requestAnimationFrame(frame);
+  if(!visible||document.hidden)return;
+  if(!drag){vel+=(.0035-vel)*.04;if(!reduce)yaw+=vel}
+  bolt.rotation.y=yaw;
+  grp.rotation.x+=((.1+tilt)-grp.rotation.x)*.05;
+  grp.position.y=reduce?0:Math.sin(t/1800)*.08;
+  shadow.material.opacity=1-grp.position.y*.6;
+  R.render(sc,cam);
+}
+raf=requestAnimationFrame(frame);
+}
+}
+</script>
+</body>
+</html>
